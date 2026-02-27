@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Car Animation</title>
+
+<style>
+body {
+  margin: 0;
+  background: #222;
+  overflow: hidden;
+  text-align: center;
+  font-family: Arial;
+}
+
+/* Road */
+.road {
+  position: relative;
+  width: 250px;
+  height: 100vh;
+  background: #333;
+  margin: auto;
+  overflow: hidden;
+}
+
+/* Moving Road Line */
+.line {
+  position: absolute;
+  width: 10px;
+  height: 100%;
+  left: 120px;
+  background: repeating-linear-gradient(
+    white 0px,
+    white 20px,
+    transparent 20px,
+    transparent 40px
+  );
+  animation: roadMove 4
+
+  
+  s linear infinite;
+}
+
+/* Cars */
+.car {
+  width: 60px;
+  position: absolute;
+}
+
+.car1 {
+  left: 40px;
+  animation: moveDown 0.01s linear infinite;
+}
+
+.car2 {
+  right: 40px;
+  animation: moveUp 0.001s linear infinite;
+}
+
+/* Animations */
+@keyframes moveDown {
+  0% { top: -120px; }
+  100% { top: 100vh; }
+}
+
+@keyframes moveUp {
+  0% { top: 100vh; }
+  100% { top: -120px; }
+}
+
+@keyframes roadMove {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(40px); }
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h2 style="color:white;">Two Cars Opposite Animation</h2>
+
+<div class="road">
+  <div class="line"></div>
+  <img src="https://cdn-icons-png.flaticon.com/512/743/743922.png" class="car car1">
+  <img src="https://cdn-icons-png.flaticon.com/512/744/744465.png" class="car car2">
+</div>
+
+<button onclick="start()">Start</button>
+<button onclick="stop()">Stop</button>
+
+<script>
+function start() {
+  document.querySelectorAll('.car, .line').forEach(el => {
+    el.style.animationPlayState = "running";
+  });
+}
+
+function stop() {
+  document.querySelectorAll('.car, .line').forEach(el => {
+    el.style.animationPlayState = "paused";
+  });
+}
+</script>
+
+</body>
+</html>
+``

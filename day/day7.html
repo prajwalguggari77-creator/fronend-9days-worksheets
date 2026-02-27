@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Real Helicopter Flying</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(animation);
+      overflow: hidden;
+    }
+
+    .helicopter {
+      position: absolute;
+      top: 40%;
+      left: -300px;
+      width: 250px;
+      height: auto;
+      animation: fly 20s linear infinite;
+    }
+
+    @keyframes fly {
+      from { left: -300px; }
+      to { left: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Replace the image URL with any real helicopter photo you prefer -->
+  <img class="helicopter" 
+       src="https://static.toiimg.com/thumb/msid-75868912,width-1280,height-720,resizemode-4/75868912.jpg" 
+       alt="Helicopter flying">
+</body>
+</html>
+
+

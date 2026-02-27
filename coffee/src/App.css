@@ -1,0 +1,191 @@
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: #f3ebe4;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 60px;
+  background: linear-gradient(to right, #6f4877, #7b3f00);
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links li {
+  cursor: pointer;
+}
+
+.nav-links .active {
+  border-bottom: 2px solid white;
+}
+
+/* TOP SECTION */
+.top-section {
+  display: flex;
+}
+
+/* HERO */
+.hero {
+  flex: 1;
+  height: 500px;
+  background: url("https://img.freepik.com/free-vector/restaurant-mural-wallpaper_52683-47493.jpg?semt=ais_user_personalization&w=740&q=80")
+    center/cover;
+  display: flex;
+  align-items: center;
+  padding-left: 50px;
+  color: white;
+  animation: zoomEffect 1s ease-in-out infinite alternate;
+}
+
+@keyframes zoomEffect {
+  0%{
+    background-size: 100%;
+}
+100%{
+  background-size: 115%;
+}
+}
+
+.hero h1 {
+  font-size: 42px;
+  opacity: 0;
+  transform: translateY(40px);
+  animation:fadeSlide 1.5s ease forwards;
+}
+
+@keyframes fadeSlide{
+  to{
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+.hero button {
+  padding: 10px 20px;
+  background: #ccc2bc;
+  border: none;
+  color: rgb(0, 0, 0);
+  margin-top: 15px;
+}
+
+/*Hover Effect */
+.hero button:hover{
+  background-color: #41819b; /*darker coffee */
+  transform: scale(1.1);
+box-shadow: 0 8px 20px rgba(7, 7, 7, 7, 7);
+}
+
+/* MENU */
+.menu-section {
+  flex: 1;
+  padding: 40px;
+  background: #c0ab97;
+}
+
+.menu-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 15px;
+}
+
+.menu-left {
+  display: flex;
+  gap: 15px;
+}
+
+.menu-left img {
+  width: 70px;
+  height: 70px;
+  border-radius: 8px;
+}
+
+.menu-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.menu-right button {
+  background: #251407;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  
+}
+
+/* ABOUT */
+.about-section {
+  display: flex;
+  height: 400px;
+}
+
+.about-image {
+  flex: 1;
+  background: url("https://colombiancoffee.us/cdn/shop/articles/tips-to-recognize-good-quality-coffee-424970.png?v=1713377616&width=1024")
+    center/cover;
+    animation: zoomEffect 1s ease-in-out infinite alternate;
+}
+
+@keyframes zoomEffect {
+  0%{
+    background-size: 100%;
+}
+100%{
+  background-size: 115%;
+}
+ 
+}
+
+.about-content {
+  flex: 1;
+  padding: 50px;
+  background: rgba(209, 108, 108, 0.089);
+}
+
+/* CONTACT */
+.contact-section {
+  display: flex;
+  padding: 50px;
+  gap: 50px;
+}
+
+.contact-right {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-right input,
+.contact-right textarea {
+  padding: 10px;
+  width: 300px;
+}
+
+.contact-right button {
+  background: #663b1b;
+  color: white;
+  border: none;
+  padding: 10px;
+}
+
+/* FOOTER */
+.footer {
+  background: #180c03;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}

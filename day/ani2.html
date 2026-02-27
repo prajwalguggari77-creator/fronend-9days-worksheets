@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <style>
+    .box{
+      height: 200px;
+      width: 200px;
+      background-color: red;
+      /* transition: 1s ease-in-out 0.5s; */
+      animation: change 1s ease-in-out  infinite alternate;
+    }
+    /* .box:hover{
+      transform: scale(0.5) translateX(100%)  rotate(120deg);  
+    }  */
+
+      @keyframes change {
+        0%{
+          transform: scale(1) rotate(0dge) translate(-10%);
+          border-radius: 0px;
+        }
+        50%{
+          transform: scale(0.5) rotate(120deg) translate(-50%);
+          border-radius: 10px;
+        }
+        100%{
+          transform: scale(0.2) rotate(140deg) translate(-100%);
+          border-radius: 50%;
+          
+        }
+        
+      }
+
+    .mainparent{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+   </style>
+</head>
+<body>
+    <div  class="mainparent">
+
+        <div class="box" style="text-align: center;">
+          <h1>hello world</h1>
+      </div>
+
+    </div>
+</body>
+</html>
+

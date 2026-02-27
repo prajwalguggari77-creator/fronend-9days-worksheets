@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <style>
+    .box{
+      height: 200px;
+      width: 200px;
+      background-color: red;
+      /* transition: 1s ease-in-out 0.5s; */
+      animation: change 1s ease-in-out  infinite alternate;
+    }
+    /* .box:hover{
+      transform: scale(0.5) translateX(100%)  rotate(120deg);  
+    }  */
+
+      @keyframes change {
+        from{
+          border-radius: 0px;
+        }
+        to{
+          border-radius: 50%; 
+        }
+        
+      }
+
+    .mainparent{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+   </style>
+</head>
+<body>
+    <div  class="mainparent">
+
+        <div class="box" style="text-align: center;">
+          <h1>hello world</h1>
+      </div>
+
+    </div>
+</body>
+</html>
